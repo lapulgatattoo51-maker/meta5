@@ -1,0 +1,6 @@
+{
+  "name": "FOREX AI PRO",
+  "description": "Plataforma institucional de análisis cuantitativo, aprendizaje automático multi-modelo y generación de señales EUR/USD con gestión de riesgo, 2FA y notificaciones push.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
